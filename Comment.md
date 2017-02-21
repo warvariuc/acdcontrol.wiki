@@ -1,0 +1,1 @@
+I don't know how to comment on Git. Just wanted to say that your description page has some minor issues in it: The examples you use lack the `/usb`-part of the path. Apart from that, I am thankfull for this program which I now use with my two 24" ACDs on a Shuttle Barebone with Lubuntu.
